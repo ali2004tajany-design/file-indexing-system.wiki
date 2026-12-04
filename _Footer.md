@@ -1,0 +1,1 @@
+[File Indexing System repository](https://github.com/ali2004tajany-design/file-indexing-system) · [Project website](https://ali2004tajany-design.github.io/file-indexing-system/) · [MIT license](https://github.com/ali2004tajany-design/file-indexing-system/blob/main/LICENSE)
